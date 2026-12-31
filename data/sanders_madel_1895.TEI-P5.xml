@@ -108,7 +108,7 @@
 </idno>
 </publicationStmt>
 <sourceDesc>
-<bibl type="MAN">Sanders, Daniel: Brief an Adele Madel. Altstrelitz, 3. August 1892</bibl>
+<bibl type="MAN">Sanders, Daniel: Brief an Adele Madel. Altstrelitz, 3. August 1895</bibl>
 <biblFull>
 <titleStmt>
 <title level="m" type="main">Brief an Adele Madel</title>
@@ -125,7 +125,7 @@
 <publicationStmt>
 <publisher/>
 <pubPlace>Altstrelitz</pubPlace>
-<date type="creation">1892</date>
+<date type="creation">1895</date>
 </publicationStmt>
 </biblFull>
 <msDesc>
@@ -226,4 +226,4 @@ Ihnen wohl nicht erst besonders zu versichern.</p><lb/>
 Herrn Gemahl<lb/>
 Ihr hochachtungsvoll ergebenster<lb/>
 </salute>         <signed> <persName ref="http://d-nb.info/gnd/119242044">Prof. Dr. Daniel Sanders</persName></signed><lb/>
-<dateline><placeName ref="http://www.geonames.org/2825922/">Altstrelitz (Meklbg)</placeName>, 3.8.92</dateline>         </closer>     </div></body></text>  </TEI>
+<dateline><placeName ref="http://www.geonames.org/2825922/">Altstrelitz (Meklbg)</placeName>, 3.8.95</dateline>         </closer>     </div></body></text>  </TEI>

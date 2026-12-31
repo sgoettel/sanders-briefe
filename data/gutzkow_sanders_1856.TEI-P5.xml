@@ -10,12 +10,6 @@
 <forename>Karl</forename>
 </persName>
 </author>
-<author>
-<persName ref="http://d-nb.info/gnd/117013846">
-<surname>Houben</surname>
-<forename>Heinrich Hubert</forename>
-</persName>
-</author>
 <editor corresp="#DTACorpusPublisher">
 <persName ref="http://d-nb.info/gnd/115266127">
 <surname>Geyken</surname>
@@ -123,12 +117,6 @@
 <forename>Karl</forename>
 </persName>
 </author>
-<author>
-<persName ref="http://d-nb.info/gnd/117013846">
-<surname>Houben</surname>
-<forename>Heinrich Hubert</forename>
-</persName>
-</author>
 </titleStmt>
 <editionStmt>
 <edition n="1"/>
@@ -148,7 +136,7 @@
 </msIdentifier>
 <physDesc>
 <handDesc>
-<p>Current</p>
+<handNote xml:id="major_hand" scope="major" scribe="copyist">Abschrift von <persName ref="http://d-nb.info/gnd/117013846"><forename>Heinrich Hubert</forename> <surname>Houben</surname></persName>, in Kurrentschrift.</handNote>
 </handDesc>
 <typeDesc>
 <p>Handschrift</p>
