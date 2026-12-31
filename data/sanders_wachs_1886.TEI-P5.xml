@@ -214,7 +214,7 @@
                 <correspAction type="sent">
                     <persName ref="http://d-nb.info/gnd/119242044">Sanders, Daniel</persName>
                     <placeName ref="http://www.geonames.org/2825922/">Altstrelitz</placeName>
-                    <date when="1886-09-24"/>
+                    <date when="1886-04-29"/>
                 </correspAction>
                 <correspAction type="received">
                     <placeName ref="http://www.geonames.org/8692920">Wittenberg</placeName>

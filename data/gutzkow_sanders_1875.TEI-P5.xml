@@ -10,12 +10,6 @@
 <forename>Karl</forename>
 </persName>
 </author>
-<author>
-<persName ref="http://d-nb.info/gnd/117013846">
-<surname>Houben</surname>
-<forename>Heinrich Hubert</forename>
-</persName>
-</author>
 <editor corresp="#DTACorpusPublisher">
 <persName ref="http://d-nb.info/gnd/115266127">
 <surname>Geyken</surname>
@@ -113,7 +107,7 @@
 </idno>
 </publicationStmt>
 <sourceDesc>
-<bibl type="MAN">Gutzkow, Karl: Brief an Daniel Sanders. Wieblingen, 14. Okober 1875. [Abschrift von Heinrich Hubert Houben]</bibl>
+<bibl type="MAN">Gutzkow, Karl: Brief an Daniel Sanders. Wieblingen, 14. Oktober 1875. [Abschrift von Heinrich Hubert Houben]</bibl>
 <biblFull>
 <titleStmt>
 <title level="m" type="main">Brief an Daniel Sanders</title>
@@ -121,12 +115,6 @@
 <persName ref="http://d-nb.info/gnd/118543830">
 <surname>Gutzkow</surname>
 <forename>Karl</forename>
-</persName>
-</author>
-<author>
-<persName ref="http://d-nb.info/gnd/117013846">
-<surname>Houben</surname>
-<forename>Heinrich Hubert</forename>
 </persName>
 </author>
 </titleStmt>
@@ -148,7 +136,7 @@
 </msIdentifier>
 <physDesc>
 <handDesc>
-<p>Current</p>
+<handNote xml:id="major_hand" scope="major" scribe="copyist">Abschrift von <persName ref="http://d-nb.info/gnd/117013846"><forename>Heinrich Hubert</forename> <surname>Houben</surname></persName>, in Kurrentschrift.</handNote>
 </handDesc>
 <typeDesc>
 <p>Handschrift</p>
